@@ -41,6 +41,16 @@ upgrade path.
     [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/11/transform-your-notes-and-research-into-dynamic-tools-with-Gemini-Notebook.html)).
     The post says nothing about an API, source limits or sessions, and this kit does not drive
     that output type.
+- **Dated note (2026-12-07), from re-opening the Google source of the rename.** Nothing earlier
+  is rewritten; the 2026-09-23 and 2026-11-23 notes describe those days. Google's own post,
+  printed date "Jul 16, 2026", still resolves and reads "Today, we’re renaming NotebookLM to
+  Gemini Notebook. It remains a standalone product" (Source:
+  [blog.google](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/),
+  read 2026-12-07; the page's structured data gives `datePublished` 2026-07-16). The text read
+  from that post says nothing about an API, limits, sessions or authentication, and the word
+  "redirect" was not found in it, so the redirect behaviour of existing links rests on the
+  other sources cited in the README and FAQ, which were not re-opened today. The CLI, the
+  package and this repository keep the old name; no script changed.
 
 ### Changed
 
