@@ -51,6 +51,35 @@ upgrade path.
   "redirect" was not found in it, so the redirect behaviour of existing links rests on the
   other sources cited in the README and FAQ, which were not re-opened today. The CLI, the
   package and this repository keep the old name; no script changed.
+- **Dated notes (2026-12-14), from two Google posts dated 2026-12-09.** Nothing earlier is
+  rewritten; the earlier dated notes describe their own days. No script changed.
+  - Google says Gemini Notebook chat now runs on Gemini 4 reasoning models, with the upgrade
+    "rolling out to Google AI subscribers now", and that "A new control now lets you fully
+    disable web search in chat"; the post adds that "The web search control is available to
+    everyone" (Source:
+    [blog.google](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/),
+    read 2026-12-14; the page's structured data gives `datePublished` 2026-12-09). The same post
+    mentions "large source libraries (up to 600 sources)" and says an answer finishes "in the
+    background" if the connection drops or the browser or app is closed. Its quality figures
+    (hallucinations "dropped by 93%", citation frequency up 21%) are Google's own, reported on
+    "NotebookBench, an evaluation framework covering everyday work and study scenarios"; the
+    post gives no size, task list or methodology for it and the comparison is against Gemini 3.
+    The post announces no API for notebook content or queries; its only mention of an API is
+    that routing via the "Gemini Decisions API" is "arriving in the coming weeks" inside
+    Notebook chat. It says nothing about authentication or session lifetime, and does not say
+    which model accounts without a subscription get. This kit's scripts were not exercised against the updated chat
+    in this review, so nothing is claimed about how the web search control or background
+    completion appear through the CLI.
+  - A Google Workspace Updates post, printed date "December 9, 2026", says Workspace
+    administrators can see Gemini Notebook usage "at both the organization level and the
+    individual user level" in the Gemini reports dashboard, and can query utilization events
+    "using the Admin SDK Reports API (under gemini_in_workspace_apps) or BigQuery log exports"
+    (Source:
+    [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html),
+    read 2026-12-14). This is admin reporting of usage events, not an API for notebook content
+    or queries, so "no supported API" for the consumer product this kit drives is unaffected.
+    The logged action names still carry the old product name. The linked Help Center and
+    Reports API reference pages were not opened.
 
 ### Changed
 
