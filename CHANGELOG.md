@@ -80,6 +80,19 @@ upgrade path.
     or queries, so "no supported API" for the consumer product this kit drives is unaffected.
     The logged action names still carry the old product name. The linked Help Center and
     Reports API reference pages were not opened.
+- **Dated note (2026-12-21), from a Google Workspace Updates post dated 2026-12-18.** Nothing
+  earlier is rewritten; the earlier dated notes describe their own days. No script changed.
+  The post, printed date "December 18, 2026", says "Gemini Notebook is expanding Studio
+  artifacts with an immersive format in beta for Audio Overviews and a new comic creation
+  experience powered by Nano Banana 3"; it states "There is no admin control for these
+  features", gives the rollout as "Available now" and the availability as "all Google
+  Workspace customers and users with personal Google accounts who are 18 years and older"
+  (Source:
+  [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html),
+  read 2026-12-21). The post states no generation limits per plan and says nothing about an
+  API, authentication or sessions, and this kit does not drive those output types, so "no
+  supported API" for the consumer product is unaffected. The Help Center pages and the two
+  "News from Google" posts it links were not opened.
 
 ### Changed
 
